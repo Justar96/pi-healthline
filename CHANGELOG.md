@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0
+
+- `/healthline` command: settings panel with live preview, plus `show`/`hide`/`icons`/`bar`/`autocompact`/`models`/`status`/`reset` subcommands. Autocompact changes apply immediately (pi reloads).
+- Live tok/s while a reply streams (`~` estimate), exact once it ends.
+- Trend segment: estimated turns left before auto-compaction.
+- Configurable segments and context bar width.
+- Autocompact tracks the overrides it writes: turning it off or narrowing `models` removes them, user-written overrides are left alone.
+- Rendering moved to `lib/render.ts`; README screenshot generated from it (`scripts/screenshot.ts`).
+
 ## 1.0.0
 
 - One-line, left-aligned statusline replacing pi's footer.
