@@ -1,0 +1,23 @@
+{
+  "name": "pi-healthline",
+  "version": "1.0.0",
+  "description": "A one-line, left-aligned statusline for pi with health-colored stats: context vs autocompact threshold, speed, cache hit, cost, thinking level",
+  "type": "module",
+  "license": "MIT",
+  "author": "Justar96",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Justar96/pi-healthline.git"
+  },
+  "homepage": "https://github.com/Justar96/pi-healthline#readme",
+  "keywords": ["pi-package", "pi-extension", "statusline", "footer"],
+  "files": ["extensions", "lib", "README.md", "CHANGELOG.md", "LICENSE"],
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions/healthline.ts", "./extensions/autocompact.ts"]
+  }
+}
